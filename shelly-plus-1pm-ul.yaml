@@ -33,7 +33,7 @@ substitutions:
   device_description: "Shelly Plus 1PM UL - UL-certified small form factor smart switch with power measurement"
 
 dashboard_import:
-  package_import_url: github://dlitz/esphome-configs-dlitz/shelly-plus-1pm-ul.yaml@${git_branch}
+  package_import_url: github://dlitz/esphome-configs-dlitz/shelly-plus-1pm-ul.yaml@${git_branch}${"#refresh=" + git_refresh if git_refresh else ""}
 
 packages:
   - !include common/esp32-u4wdh.yaml

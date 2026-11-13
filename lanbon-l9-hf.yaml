@@ -6,7 +6,7 @@ substitutions:
   calibration_pulse_power_meter: 0.07874192291723468
 
 dashboard_import:
-  package_import_url: github://dlitz/esphome-configs-dlitz/lanbon-l9-hf.yaml@${git_branch}
+  package_import_url: github://dlitz/esphome-configs-dlitz/lanbon-l9-hf.yaml@${git_branch}${"#refresh=" + git_refresh if git_refresh else ""}
 
 packages:
   - !include common/esp32s3.yaml

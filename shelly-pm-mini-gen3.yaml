@@ -19,7 +19,7 @@ substitutions:
   filtering: true
 
 dashboard_import:
-  package_import_url: github://dlitz/esphome-configs-dlitz/shelly-pm-mini-gen3.yaml@${git_branch}
+  package_import_url: github://dlitz/esphome-configs-dlitz/shelly-pm-mini-gen3.yaml@${git_branch}${"#refresh=" + git_refresh if git_refresh else ""}
 
 packages:
   - !include common/esp-shelly-c38f.yaml    # TODO: Does this device have this SoC

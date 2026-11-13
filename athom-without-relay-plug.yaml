@@ -3,7 +3,7 @@ substitutions:
   time_source: sntp_time
 
 dashboard_import:
-  package_import_url: github://dlitz/esphome-configs-dlitz/athom-without-relay-plug.yaml@${git_branch}
+  package_import_url: github://dlitz/esphome-configs-dlitz/athom-without-relay-plug.yaml@${git_branch}${"#refresh=" + git_refresh if git_refresh else ""}
 
 packages:
   # - url: https://github.com/athom-tech/athom-configs.git

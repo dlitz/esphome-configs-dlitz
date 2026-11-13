@@ -28,7 +28,7 @@ substitutions:
   device_description: "Shelly Plus i4 - 4x smart Wi-Fi switch inputs"
 
 dashboard_import:
-  package_import_url: github://dlitz/esphome-configs-dlitz/shelly-plus-i4.yaml@${git_branch}
+  package_import_url: github://dlitz/esphome-configs-dlitz/shelly-plus-i4.yaml@${git_branch}${"#refresh=" + git_refresh if git_refresh else ""}
 
 packages:
   - !include common/esp32-u4wdh.yaml
