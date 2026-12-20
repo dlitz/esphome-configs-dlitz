@@ -16,10 +16,12 @@ packages:
     files:
       - athom-without-relay-plug.yaml
 
+  - !include common/debug-reset-reason.yaml
   - !include common/git-branch.yaml
   - !include common/ota.yaml
   - !include common/ota-update-password.yaml
   - !include common/provisioning.yaml
+  - !include common/store-yaml.yaml
 
 esphome:
   name: "${name}"
