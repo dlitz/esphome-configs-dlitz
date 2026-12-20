@@ -24,6 +24,7 @@ dashboard_import:
 packages:
   - !include common/esp-shelly-c38f.yaml    # TODO: Does this device have this SoC
   - !include common/cpu-temperature.yaml
+  - !include common/debug-reset-reason.yaml
   - !include common/factory-reset.yaml
   - !include common/flash-write-interval.yaml
   - !include common/git-branch.yaml
@@ -33,6 +34,7 @@ packages:
   - !include common/safe-mode.yaml
   - !include common/shelly-button.yaml
   - !include common/shelly-ntc-temperature.yaml
+  - !include common/store-yaml.yaml
   - !include common/time.yaml
   - !include common/uptime-info.yaml
   - !include common/wifi-info.yaml
