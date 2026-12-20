@@ -15,6 +15,7 @@ packages:
   - !include common/factory-reset.yaml
   - !include common/flash-write-interval.yaml
   - !include common/git-branch.yaml
+  - !include common/improv-ble.yaml
   - !include common/ota.yaml
   - !include common/ota-update-password.yaml
   - !include common/provisioning.yaml
@@ -86,7 +87,7 @@ network:
   enable_ipv6: true
   # min_ipv6_addr_count: 2
 
-esp32_improv:
+improv_ble:
   authorizer: authorize_improv_over_ble_binary_sensor
 
 esp32_ble_tracker:

@@ -15,6 +15,9 @@ substitutions:
   shelly_ntc_temperature_pin: GPIO3
   update_interval: 5s
 
+  # Improv-over-BLE authorizer button (double-click it)
+  improv_authorizer_button_id: shelly_button_id
+
   # Whether to apply sensor filtering
   filtering: true
 
@@ -28,6 +31,8 @@ packages:
   - !include common/factory-reset.yaml
   - !include common/flash-write-interval.yaml
   - !include common/git-branch.yaml
+  - !include common/improv-ble.yaml
+  - !include common/improv-serial.yaml
   - !include common/ota.yaml
   - !include common/ota-update-password.yaml
   - !include common/provisioning.yaml
@@ -77,11 +82,6 @@ captive_portal:
 network:
   enable_ipv6: true
   # min_ipv6_addr_count: 2
-
-improv_serial:
-
-esp32_improv:
-  authorizer: shelly_button_id
 
 # esp32_ble_tracker:
 #   scan_parameters:

@@ -27,6 +27,9 @@ substitutions:
   room: ""
   device_description: "Shelly Plus i4 - 4x smart Wi-Fi switch inputs"
 
+  # Improv-over-BLE authorizer button (double-click it)
+  improv_authorizer_button_id: shelly_button_id
+
 dashboard_import:
   package_import_url: github://dlitz/esphome-configs-dlitz/shelly-plus-i4.yaml@${git_branch}
 
@@ -37,6 +40,8 @@ packages:
   - !include common/factory-reset.yaml
   - !include common/flash-write-interval.yaml
   - !include common/git-branch.yaml
+  - !include common/improv-ble.yaml
+  - !include common/improv-serial.yaml
   - !include common/ota.yaml
   - !include common/ota-update-password.yaml
   - !include common/provisioning.yaml
@@ -83,11 +88,6 @@ wifi:
 # web_server:
 
 captive_portal:
-
-improv_serial:
-
-esp32_improv:
-  authorizer: shelly_button_id
 
 esp32_ble_tracker:
   scan_parameters:
