@@ -13,6 +13,9 @@ esp32:
   flash_size: 8MB
   framework:
     type: esp-idf
+    advanced:
+      # saves IRAM by selecting the specific flash driver needed for this hardware
+      flash_chip: gd
     sdkconfig_options:
       CONFIG_MBEDTLS_SSL_PROTO_TLS1_3: "y"  # TLS1.3 support still isn't enabled by default in IDF 5.5.2
       # CONFIG_MBEDTLS_DEFAULT_CERTIFICATE_BUNDLE: CONFIG_MBEDTLS_CERTIFICATE_BUNDLE_DEFAULT_CMN
