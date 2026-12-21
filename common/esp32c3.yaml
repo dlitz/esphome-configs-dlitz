@@ -5,3 +5,7 @@ esp32:
     sdkconfig_options:
       CONFIG_MBEDTLS_SSL_PROTO_TLS1_3: "y"  # TLS1.3 support still isn't enabled by default in IDF 5.5.2
       # CONFIG_LWIP_NETIF_LOOPBACK: "n"     # Apparently there's a bug causing the ICMPv6 Router Solicitation to go out over the loopback interface rather than wifi
+
+      # Increase watchdog timeout from the default of 5 seconds on single-core
+      # ESP devices.
+      CONFIG_ESP_TASK_WDT_TIMEOUT_S: "10"
