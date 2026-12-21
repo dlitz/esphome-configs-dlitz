@@ -40,7 +40,7 @@ packages:
   - !include common/safe-mode.yaml
   - !include common/shelly-button.yaml
   - !include common/shelly-ntc-temperature.yaml
-  - !include common/store-yaml.yaml
+  # - !include common/store-yaml.yaml
   - !include common/time.yaml
   - !include common/uptime-info.yaml
   - !include common/wifi-info.yaml

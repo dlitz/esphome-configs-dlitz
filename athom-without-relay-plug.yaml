@@ -21,7 +21,7 @@ packages:
   - !include common/ota.yaml
   - !include common/ota-update-password.yaml
   - !include common/provisioning.yaml
-  - !include common/store-yaml.yaml
+  # - !include common/store-yaml.yaml
 
 esphome:
   name: "${name}"
