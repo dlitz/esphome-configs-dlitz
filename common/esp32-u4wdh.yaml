@@ -7,10 +7,6 @@
 packages:
   - !include esp32.yaml
 
-esphome:
-  platformio_options:
-    board_build.flash_mode: dio
-
 esp32:
   variant: esp32
   # cpu_frequency: 240MHz
